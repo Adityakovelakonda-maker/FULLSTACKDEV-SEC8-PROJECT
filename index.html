@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>NovaInvest - Smart Wealth</title>
+
+<link rel="stylesheet" href="style.css">
+
+<script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+
+</head>
+
+<body>
+
+<!-- LOGIN -->
+<div class="login" id="login">
+<div class="login-box glass">
+<h2>NovaInvest</h2>
+<input id="user" placeholder="admin">
+<input id="pass" type="password" placeholder="1234">
+<button onclick="loginUser()">Login</button>
+</div>
+</div>
+
+<!-- SIDEBAR -->
+<div class="sidebar glass" id="sidebar">
+<h2>NovaInvest</h2>
+<div onclick="show('dashboard')">Dashboard</div>
+<div onclick="show('market')">Market</div>
+<div onclick="show('portfolio')">Investments</div>
+</div>
+
+<!-- MAIN -->
+<div class="main" id="main">
+
+<div id="dashboard" class="page active">
+<h1>Dashboard</h1>
+<div class="cards">
+<div class="glass card">Balance $22,000</div>
+<div class="glass card">Invested $14,500</div>
+<div class="glass card">Profit $7,500</div>
+</div>
+
+<div class="glass card">
+<canvas id="chart"></canvas>
+</div>
+</div>
+
+<div id="market" class="page">
+<h1>Stock Market</h1>
+<div class="glass card">
+<table id="marketTable"></table>
+</div>
+</div>
+
+<div id="portfolio" class="page">
+<h1>Your Investments</h1>
+<div class="glass card">
+<table id="portfolioTable"></table>
+</div>
+</div>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
